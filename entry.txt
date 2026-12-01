@@ -1,0 +1,1 @@
+v3.1.0 — Password reset complete. New password must differ from the last 12. It is the one I used in 2019.
